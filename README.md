@@ -8,7 +8,7 @@ Este proyecto consiste en una **API Backend modular y moderna** desarrollada par
 
 Para mantener el proyecto liviano, enfocado en la lógica del negocio y alineado con los requerimientos iniciales, se seleccionaron las siguientes tecnologías:
 
-*   **Node.js**: Entorno de ejecución para JavaScript en el servidor (configurado de forma moderna con soporte nativo para **ECMAScript Modules** `import`/`export`).
+*   **Node.js**: Entorno de ejecución para JavaScript en el servidor.
 *   **Express**: Framework para la gestión del servidor HTTP, enrutamiento y manejo de peticiones/respuestas.
 *   **Nodemon**: Utilizada para el reinicio automático del servidor ante cualquier cambio en el código.
 
